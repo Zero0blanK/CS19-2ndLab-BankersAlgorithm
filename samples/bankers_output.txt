@@ -1,0 +1,28 @@
+============================================================
+BANKER'S ALGORITHM - SAFETY CHECK
+============================================================
+Number of processes: 5
+Number of resource types: 3
+Enter the Allocation matrix:
+  Allocation P0 (3 values, space-separated): 0 1 0
+  Allocation P1 (3 values, space-separated): 2 0 0
+  Allocation P2 (3 values, space-separated): 3 0 2
+  Allocation P3 (3 values, space-separated): 2 1 1
+  Allocation P4 (3 values, space-separated): 0 0 2
+Enter the Maximum matrix:
+  Maximum P0 (3 values, space-separated): 7 5 3
+  Maximum P1 (3 values, space-separated): 3 2 2
+  Maximum P2 (3 values, space-separated): 9 0 2
+  Maximum P3 (3 values, space-separated): 2 2 2
+  Maximum P4 (3 values, space-separated): 4 3 3
+Available resources (3 values, space-separated): 3 3 2
+
+Need Matrix:
+P0: [7, 4, 3]
+P1: [1, 2, 2]
+P2: [6, 0, 0]
+P3: [0, 1, 1]
+P4: [4, 3, 1]
+
+System is in a Safe State.
+Safe Sequence: P1 -> P3 -> P4 -> P0 -> P2

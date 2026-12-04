@@ -1,0 +1,73 @@
+==================================================================
+CPU SCHEDULING SIMULATOR
+==================================================================
+Number of processes: 4
+Arrival time of P1: 0
+Burst time of P1: 5
+Arrival time of P2: 1
+Burst time of P2: 3
+Arrival time of P3: 2
+Burst time of P3: 8
+Arrival time of P4: 3
+Burst time of P4: 6
+Time quantum (for Round Robin): 3
+
+==================================================================
+First Come First Serve (FCFS) - Non-Preemptive
+==================================================================
+Gantt Chart (execution order):
+|    P1    |  P2  |       P3       |     P4     |
+0          5      8                16           22
+
+Process     Arrival   Burst  Completion  Turnaround   Waiting
+------------------------------------------------------------------
+P1                0       5           5           5         0
+P2                1       3           8           7         4
+P3                2       8          16          14         6
+P4                3       6          22          19        13
+------------------------------------------------------------------
+Average Waiting Time    : 5.75
+Average Turnaround Time : 11.25
+
+==================================================================
+Shortest Job First (SJF) - Non-Preemptive
+==================================================================
+Gantt Chart (execution order):
+|    P1    |  P2  |     P4     |       P3       |
+0          5      8            14               22
+
+Process     Arrival   Burst  Completion  Turnaround   Waiting
+------------------------------------------------------------------
+P1                0       5           5           5         0
+P2                1       3           8           7         4
+P3                2       8          22          20        12
+P4                3       6          14          11         5
+------------------------------------------------------------------
+Average Waiting Time    : 5.25
+Average Turnaround Time : 10.75
+
+==================================================================
+Round Robin (time quantum = 3) - Preemptive
+==================================================================
+Gantt Chart (execution order):
+|  P1  |  P2  |  P3  |  P4  | P1 |  P3  |  P4  | P3 |
+0      3      6      9      12   14     17     20   22
+
+Process     Arrival   Burst  Completion  Turnaround   Waiting
+------------------------------------------------------------------
+P1                0       5          14          14         9
+P2                1       3           6           5         2
+P3                2       8          22          20        12
+P4                3       6          20          17        11
+------------------------------------------------------------------
+Average Waiting Time    : 8.50
+Average Turnaround Time : 14.00
+
+==================================================================
+COMPARISON
+==================================================================
+Algorithm                                      Avg Wait   Avg Turn
+------------------------------------------------------------------
+First Come First Serve (FCFS)                      5.75      11.25
+Shortest Job First (SJF)                           5.25      10.75
+Round Robin (time quantum = 3)                     8.50      14.00
